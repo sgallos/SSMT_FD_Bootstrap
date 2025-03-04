@@ -32,7 +32,7 @@ disp('Initializing State-Space Multitaper Spectrogram Analysis...');
 
 % Select dataset (change filename to use different datasets)
 datasets = {'Mass_13_Sedline_copy_raw.mat', 'SED10.mat'};  % Cell array
-dataset_name = datasets{1};  % Use curly braces {} to access elements
+dataset_name = datasets{3};  % Use curly braces {} to access elements
 
 data_path = fullfile('data', dataset_name);
 
