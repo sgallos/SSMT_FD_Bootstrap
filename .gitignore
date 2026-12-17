@@ -1,0 +1,7 @@
+# Patient and recording data never go in this repo.
+# They live in a restricted MIT Dropbox folder (see README, "Data").
+data/
+*.edf
+*.bdf
+*.xlsx
+.DS_Store
